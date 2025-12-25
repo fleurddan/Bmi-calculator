@@ -19,6 +19,6 @@ and displays the result directly on the page.
 
 ## How to Run
 
-1. Clone the repository:
+Clone the repository:
    ```bash
    git clone https://github.com/fleurddan/bmi-calculator.git
