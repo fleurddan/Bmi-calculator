@@ -21,4 +21,4 @@ and displays the result directly on the page.
 
 Clone the repository:
    ```bash
-   git clone https://github.com/fleurddan/bmi-calculator.git
+   git clone https://github.com/zehrakurddan/bmi-calculator.git
